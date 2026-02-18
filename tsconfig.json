@@ -19,6 +19,7 @@
     "incremental": true,
     "types": [
       "node"
+<<<<<<< HEAD
     ],
     "baseUrl": ".",
     "paths": {
@@ -26,6 +27,9 @@
         "./*"
       ]
     }
+=======
+    ]
+>>>>>>> d130cd802cc19f55be0b13fe700c119c2756f9f7
   },
   "include": [
     "next-env.d.ts",
